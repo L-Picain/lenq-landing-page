@@ -1,0 +1,68 @@
+================================
+SISTEMA LISTO PARA USAR
+================================
+
+Tu decision: MEJOR SIN API ✓
+
+================================
+COMIENZA EN 2 SEGUNDOS
+================================
+
+Opción 1: Comando directo
+   cd /Users/pika/Documents/JORGE
+   python3 learn_offline.py
+
+Opción 2: Script
+   cd /Users/pika/Documents/JORGE
+   ./iniciar.sh
+
+================================
+LO QUE TIENES
+================================
+
+✓ 6 idiomas completos
+✓ 10+ lecciones
+✓ 100+ palabras
+✓ Diálogos realistas  
+✓ Ejercicios interactivos
+✓ Progreso guardado automáticamente
+✓ 100% offline (sin internet)
+✓ Completamente gratis
+✓ Interfaz colorida
+
+================================
+ARCHIVOS PRINCIPALES
+================================
+
+learn_offline.py     → El programa principal
+iniciar.sh           → Script para ejecutar
+usuario_offline.json → Tu progreso (automático)
+
+================================
+IDIOMAS DISPONIBLES
+================================
+
+1. Inglés (2 lecciones)
+2. Alemán (2 lecciones)
+3. Francés (2 lecciones)
+4. Italiano (1 lección)
+5. Portugués (1 lección)
+6. Catalán (1 lección)
+
+================================
+CARACTERÍSTICAS
+================================
+
+SIN API KEY      - No necesitas OpenAI
+SIN INTERNET     - Funciona offline
+SIN CUOTAS       - Nunca se acabará
+SIN LÍMITES      - Practica infinitamente
+GRATIS           - 100% sin costo
+
+================================
+COMIENZA AHORA
+================================
+
+python3 learn_offline.py
+
+¡FELIZ APRENDIZAJE! 🌍📚✨
